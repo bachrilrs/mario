@@ -1,0 +1,7 @@
+pyproject.toml
+src/__init__.py
+src/mario.egg-info/PKG-INFO
+src/mario.egg-info/SOURCES.txt
+src/mario.egg-info/dependency_links.txt
+src/mario.egg-info/requires.txt
+src/mario.egg-info/top_level.txt

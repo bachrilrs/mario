@@ -1,0 +1,64 @@
+fenetre:
+  titre: "Super Mario Bros"
+  largeur: 1500
+  hauteur: 600
+  fps: 60
+
+mario:
+  largeur: 48
+  hauteur: 64
+  x_initial: 100
+  vitesse: 5
+
+physique:
+  gravite: 1 # Accélération verticale
+  force_saut: 18 # Vitesse initiale du saut
+  vitesse_chute_max: 20 # v max chute
+
+couleurs:
+  bleu_ciel: "#87CEEB"
+  sol: [139, 90, 43]
+  bloc: [185, 108, 54]
+  bordure_bloc: [117, 64, 28]
+
+  mario:
+    rouge: "#e72020"
+    bleu: [35, 79, 203]
+    peau: [255, 203, 145]
+    marron: [117, 62, 28]
+    noir: [37, 24, 16]
+    jaune: [255, 221, 53]
+
+sol:
+  hauteur: 40
+
+maps:
+  map_1:
+    nom: "Classique"
+    blocs:
+      - [
+          240, # Position X : distance depuis le bord gauche
+          440, # Position Y : distance depuis le haut de la fenêtre
+          100, # Largeur du bloc en pixels
+          40, # Hauteur du bloc en pixels
+        ]
+      - [440, 360, 120, 40]
+      - [680, 440, 100, 40]
+      - [980, 440, 100, 40]
+      - [1280, 400, 100, 40]
+
+  map_2:
+    nom: "Plateformes"
+    blocs:
+      - [220, 440, 120, 30]
+      - [400, 340, 120, 30]
+      - [580, 240, 120, 30]
+      - [760, 400, 120, 30]
+
+  map_3:
+    nom: "Obstacles"
+    blocs:
+      - [240, 480, 60, 80]
+      - [440, 440, 60, 120]
+      - [600, 500, 120, 60]
+      - [800, 380, 100, 40]
