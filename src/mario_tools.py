@@ -77,3 +77,26 @@ def afficher_mario(ecran, joueur, config):
                     couleurs[lettre],
                     pixel
                 )
+
+
+
+def deplacer_mario(joueur, direction, vitesse_y, obstacles, config):
+    """Gère l'ensemble des mouvements de Mario."""
+
+    touches = pygame.key.get_pressed()
+    vitesse = config["mario"]["vitesse"]
+
+    vitesse_x = 0
+
+    # 1. Déplacement horizontal
+    if touches[pygame.K_LEFT]:
+        vitesse_x = -vitesse
+        direction = "gauche"
+
+    elif touches[pygame.K_RIGHT]:
+        vitesse_x = vitesse
+        direction = "droite"
+
+    joueur.x += vitesse_x
+
+    return direction, vitesse_y
